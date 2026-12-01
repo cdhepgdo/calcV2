@@ -381,15 +381,15 @@ export const PRECIOS_RECIBIDOS = [
   },
   {
     "nombre": "Iphone 12 pro (128gb)",
-    "usd": 180
+    "usd": 170
   },
   {
     "nombre": "IPhone 12 pro (256gb)",
-    "usd": 190
+    "usd": 180
   },
   {
     "nombre": "IPhone 12 pro (512gb)",
-    "usd": 200
+    "usd": 190
   },
   {
     "nombre": "IPhone 12proMax128gb",
@@ -441,11 +441,11 @@ export const PRECIOS_RECIBIDOS = [
   },
   {
     "nombre": "IPhone 13 pro Max (512gb)",
-    "usd": 430
+    "usd": 400
   },
   {
     "nombre": "IPhone 13 pro Max (1TBgb)",
-    "usd": 430
+    "usd": 420
   },
   {
     "nombre": "IPhone 14 (128gb)",
@@ -481,7 +481,7 @@ export const PRECIOS_RECIBIDOS = [
   },
   {
     "nombre": "IPhone 14 pro Max (128gb)",
-    "usd": 440
+    "usd": 400
   },
   {
     "nombre": "IPhone 14 pro Max (256gb)",
@@ -497,11 +497,11 @@ export const PRECIOS_RECIBIDOS = [
   },
   {
     "nombre": "IPhone 15 (256gb)",
-    "usd": 380
+    "usd": 350
   },
   {
     "nombre": "IPhone 15 (512gb)",
-    "usd": 400
+    "usd": 380
   },
   {
     "nombre": "Iphone 15 plus (128gb)",
@@ -529,43 +529,43 @@ export const PRECIOS_RECIBIDOS = [
   },
   {
     "nombre": "Iphone 15 pro Max (1TB)",
-    "usd": 630
+    "usd": 600
   },
   {
     "nombre": "IPhone 16 (128gb)",
-    "usd": 530
+    "usd": 500
   },
   {
     "nombre": "IPhone 16 (256gb)",
-    "usd": 560
-  },
-  {
-    "nombre": "IPhone 16 PLUS (128gb)",
     "usd": 520
   },
   {
+    "nombre": "IPhone 16 PLUS (128gb)",
+    "usd": 480
+  },
+  {
     "nombre": "IPhone 16 PLUS (256gb)",
-    "usd": 550
+    "usd": 500
   },
   {
     "nombre": "IPhone 16 pro (128gb)",
-    "usd": 640
+    "usd": 580
   },
   {
     "nombre": "IPhone 16 pro (256)",
-    "usd": 670
+    "usd": 600
   },
   {
     "nombre": "IPhone 16 pro (1TB)",
-    "usd": 670
+    "usd": 630
   },
   {
     "nombre": "IPhone 16 pro Max (256gb)",
-    "usd": 750
+    "usd": 700
   },
   {
     "nombre": "IPhone 16 pro Max (512gb)",
-    "usd": 780
+    "usd": 750
   },
   {
     "nombre": "IPhone 16 pro Max (1TB)",
@@ -581,15 +581,15 @@ export const PRECIOS_RECIBIDOS = [
   },
   {
     "nombre": "IPhone 17 pro Max 512",
-    "usd": 1050
+    "usd": 1030
   },
   {
     "nombre": "IPhone 17 pro Max 1TB",
-    "usd": 1150
+    "usd": 1050
   },
   {
     "nombre": "IPhone 17 pro Max 2tB",
-    "usd": 1200
+    "usd": 1100
   },
   {
     "nombre": "IPhone 18 pro Max 256",
@@ -597,14 +597,14 @@ export const PRECIOS_RECIBIDOS = [
   },
   {
     "nombre": "IPhone 18 pro Max 512",
-    "usd": 1280
+    "usd": 1150
   },
   {
     "nombre": "IPhone 18 pro Max 1TB",
-    "usd": 1380
+    "usd": 1300
   },
   {
     "nombre": "IPhone 18 pro Max 2tB",
-    "usd": 1500
+    "usd": 1400
   }
 ];

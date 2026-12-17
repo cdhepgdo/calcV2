@@ -127,7 +127,7 @@ export const PRECIOS_VENTA = [
   },
   {
     "nombre": "IPhone 14 (128gb)",
-    "usd": 365
+    "usd": 349
   },
   {
     "nombre": "IPhone 14 (256gb)",
@@ -150,7 +150,7 @@ export const PRECIOS_VENTA = [
     "usd": 479
   },
   {
-    "nombre": "IPhone 14 pro(128gb) gold silver",
+    "nombre": "pro(128gb)goldsilver",
     "usd": 499
   },
   {
@@ -163,11 +163,11 @@ export const PRECIOS_VENTA = [
   },
   {
     "nombre": "IPhone 14 pro Max (128gb)",
-    "usd": 539
+    "usd": 529
   },
   {
     "nombre": "IPhone 14 pro Max (256gb)",
-    "usd": 639
+    "usd": 569
   },
   {
     "nombre": "IPhone 14 pro Max (512gb)",
@@ -286,8 +286,12 @@ export const PRECIOS_VENTA = [
     "usd": 1090
   },
   {
-    "nombre": "IPhone 17 pro max 256 open",
-    "usd": 1169
+    "nombre": "IPhone 17 pro max 256 op",
+    "usd": 1090
+  },
+  {
+    "nombre": "IPhone 17 pro max 256 op100%",
+    "usd": 1140
   },
   {
     "nombre": "Iphone 17 pro 256gb",
@@ -405,7 +409,7 @@ export const PRECIOS_RECIBIDOS = [
   },
   {
     "nombre": "IPhone 13 ( 128gb)",
-    "usd": 210
+    "usd": 200
   },
   {
     "nombre": "IPhone 13 (256gb)",
@@ -449,7 +453,7 @@ export const PRECIOS_RECIBIDOS = [
   },
   {
     "nombre": "IPhone 14 (128gb)",
-    "usd": 250
+    "usd": 240
   },
   {
     "nombre": "IPhone 14 (256gb)",
@@ -485,7 +489,7 @@ export const PRECIOS_RECIBIDOS = [
   },
   {
     "nombre": "IPhone 14 pro Max (256gb)",
-    "usd": 470
+    "usd": 430
   },
   {
     "nombre": "IPhone 14 pro Max (512gb)",
@@ -577,15 +581,15 @@ export const PRECIOS_RECIBIDOS = [
   },
   {
     "nombre": "IPhone 17 pro Max 256",
-    "usd": 950
+    "usd": 919
   },
   {
     "nombre": "IPhone 17 pro Max 512",
-    "usd": 1030
+    "usd": 980
   },
   {
     "nombre": "IPhone 17 pro Max 1TB",
-    "usd": 1050
+    "usd": 1040
   },
   {
     "nombre": "IPhone 17 pro Max 2tB",
